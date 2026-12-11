@@ -1,7 +1,7 @@
 
 <div align="center">
 
-  <img src="./assets/ditox-rider.gif" alt="DITOX AI Rider — Futuristic animated banner" width="100%" />
+  <img src="./assets/ditox-rider.gif?v=2" alt="DITOX AI Rider — Futuristic animated banner" width="100%" />
 
   <h1>Gerardo Canales Ramirez <sub>alias DITOX</sub></h1>
 
