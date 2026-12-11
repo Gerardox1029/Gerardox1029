@@ -98,7 +98,7 @@ def build_frame(source: Image.Image, index: int, particles: list[tuple[int, int,
 
     draw.rounded_rectangle((43, 47, 174, 73), radius=12, fill=(7, 13, 30, 205), outline=(*CYAN, 135))
     draw.ellipse((56, 56, 104, 104), fill=(64, 245, 182, 255))
-    draw.text((72, 54), "SYSTEM ONLINE", font=label_font, fill=(171, 255, 232, 255))
+    draw.text((72, 54), "Hello! I'm", font=label_font, fill=(171, 255, 232, 255))
 
     # Layered title gives a restrained cyber-neon edge without sacrificing legibility.
     draw.text((45, 94), "DITOX", font=title_font, fill=(*VIOLET, 145), stroke_width=4, stroke_fill=(20, 8, 45, 120))
