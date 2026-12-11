@@ -97,7 +97,6 @@ def build_frame(source: Image.Image, index: int, particles: list[tuple[int, int,
     subtitle_font = load_font(18)
 
     draw.rounded_rectangle((43, 47, 174, 73), radius=12, fill=(7, 13, 30, 205), outline=(*CYAN, 135))
-    draw.ellipse((56, 56, 104, 104), fill=(64, 245, 182, 255))
     draw.text((72, 54), "Hello! I'm", font=label_font, fill=(171, 255, 232, 255))
 
     # Layered title gives a restrained cyber-neon edge without sacrificing legibility.
